@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3D988F26-E9A7-419C-8844-C00DD7DBA22C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GLODCatalog</RootNamespace>
+    <AssemblyName>GLODCatalog</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="admin\addelev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\addelev.Designer.cs">
+      <DependentUpon>addelev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\addprof.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\addprof.Designer.cs">
+      <DependentUpon>addprof.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin.Designer.cs">
+      <DependentUpon>admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="catalogglodDataSet.cs">
+      <DependentUpon>catalogglodDataSet.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="catalogglodDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>catalogglodDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="admin\deleteelev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\deleteelev.Designer.cs">
+      <DependentUpon>deleteelev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\deleteprof.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\deleteprof.Designer.cs">
+      <DependentUpon>deleteprof.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\editelev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\editelev.Designer.cs">
+      <DependentUpon>editelev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\editnote.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\editnote.Designer.cs">
+      <DependentUpon>editnote.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\editprof.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\editprof.Designer.cs">
+      <DependentUpon>editprof.cs</DependentUpon>
+    </Compile>
+    <Compile Include="elev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="elev.Designer.cs">
+      <DependentUpon>elev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\frm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\frm.Designer.cs">
+      <DependentUpon>frm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="loginadmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="loginadmin.Designer.cs">
+      <DependentUpon>loginadmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="loginelev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="loginelev.Designer.cs">
+      <DependentUpon>loginelev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="loginprofesor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="loginprofesor.Designer.cs">
+      <DependentUpon>loginprofesor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\modelev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\modelev.Designer.cs">
+      <DependentUpon>modelev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\modnota.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\modnota.Designer.cs">
+      <DependentUpon>modnota.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\modprof.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\modprof.Designer.cs">
+      <DependentUpon>modprof.cs</DependentUpon>
+    </Compile>
+    <Compile Include="profesor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="profesor.Designer.cs">
+      <DependentUpon>profesor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="admin\showall.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\showall.Designer.cs">
+      <DependentUpon>showall.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="admin\addelev.resx">
+      <DependentUpon>addelev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\addprof.resx">
+      <DependentUpon>addprof.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin.resx">
+      <DependentUpon>admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\deleteelev.resx">
+      <DependentUpon>deleteelev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\deleteprof.resx">
+      <DependentUpon>deleteprof.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\editelev.resx">
+      <DependentUpon>editelev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\editnote.resx">
+      <DependentUpon>editnote.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\editprof.resx">
+      <DependentUpon>editprof.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\frm.resx">
+      <DependentUpon>frm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="elev.resx">
+      <DependentUpon>elev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="loginadmin.resx">
+      <DependentUpon>loginadmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="loginelev.resx">
+      <DependentUpon>loginelev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="loginprofesor.resx">
+      <DependentUpon>loginprofesor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\modelev.resx">
+      <DependentUpon>modelev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\modnota.resx">
+      <DependentUpon>modnota.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\modprof.resx">
+      <DependentUpon>modprof.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="profesor.resx">
+      <DependentUpon>profesor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="admin\showall.resx">
+      <DependentUpon>showall.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="catalogglodDataSet.xsc">
+      <DependentUpon>catalogglodDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="catalogglodDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>catalogglodDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="catalogglodDataSet.xss">
+      <DependentUpon>catalogglodDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="catalogglod.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="catalogglod_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>catalogglod.mdf</DependentUpon>
+    </Content>
+    <None Include="Resources\afisaremediagenerala128.png" />
+    <None Include="Resources\afisarenota128.png" />
+    <None Include="Resources\adaugarenota128.png" />
+    <None Include="Resources\afisareabsente128.png" />
+    <None Include="Resources\adaugareabsenta128.png" />
+    <None Include="Resources\home128.png" />
+    <None Include="Resources\afisareabsente.png" />
+    <None Include="Resources\adaugarenotat.png" />
+    <None Include="Resources\afisarenote.png" />
+    <None Include="Resources\buton incapoi.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 Client Profile %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Sql.Server.Express.10.0">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2008 Express</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

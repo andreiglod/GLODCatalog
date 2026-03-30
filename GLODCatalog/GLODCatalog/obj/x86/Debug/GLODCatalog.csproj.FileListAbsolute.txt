@@ -1,0 +1,138 @@
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.pdb
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Form1.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Properties.Resources.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.csproj.GenerateResource.Cache
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.exe
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.pdb
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod.mdf
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod_log.ldf
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe.config
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginelev.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginprofesor.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.elev.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.admin.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginadmin.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.profesor.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addprof.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modelev.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe.config
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.exe
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.pdb
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod.mdf
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod_log.ldf
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.pdb
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addprof.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.admin.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.elev.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Form1.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginadmin.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginelev.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginprofesor.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modelev.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.profesor.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Properties.Resources.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.csproj.GenerateResource.Cache
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addelev.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addelev.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modprof.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.showall.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteelev.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteprof.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editnote.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modnota.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editelev.resources
+C:\Users\Andrei\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editprof.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.csprojResolveAssemblyReference.cache
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteelev.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteprof.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editelev.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editnote.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editprof.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modnota.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modprof.resources
+C:\Users\elev\Desktop\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.showall.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe.config
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.exe
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.pdb
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod.mdf
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod_log.ldf
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.pdb
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addelev.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addprof.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.admin.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteelev.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteprof.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editelev.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editnote.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editprof.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.elev.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Form1.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginadmin.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginelev.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginprofesor.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modelev.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modnota.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modprof.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.profesor.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Properties.Resources.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.showall.resources
+I:\nou atestat ca n-am ce face\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.csproj.GenerateResource.Cache
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe.config
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.exe
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.pdb
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod.mdf
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod_log.ldf
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.pdb
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addelev.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addprof.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.admin.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteelev.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteprof.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editelev.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editnote.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editprof.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.elev.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Form1.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginadmin.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginelev.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginprofesor.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modelev.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modnota.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modprof.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.profesor.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Properties.Resources.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.showall.resources
+C:\Users\andreiglod\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.csproj.GenerateResource.Cache
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe.config
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.exe
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.pdb
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addelev.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.addprof.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.admin.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteelev.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.deleteprof.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editelev.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editnote.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.editprof.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.elev.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Form1.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginadmin.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginelev.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.loginprofesor.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modelev.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modnota.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.modprof.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.profesor.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.Properties.Resources.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.showall.resources
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.csproj.GenerateResource.Cache
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod.mdf
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\catalogglod_log.ldf
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.exe
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\bin\Debug\GLODCatalog.pdb
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.csprojResolveAssemblyReference.cache
+C:\Users\Andrei\Desktop\GLODAtestat\GLODCatalog\GLODCatalog\obj\x86\Debug\GLODCatalog.frm.resources
